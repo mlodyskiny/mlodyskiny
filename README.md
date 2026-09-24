@@ -2,3 +2,5 @@
 [![CloseHandle](https://img.shields.io/badge/CloseHandle-121212?logo=myanimelist)](https://myanimelist.net/profile/CloseHandle)
 
 <img width="579" height="355" alt="image" src="https://github.com/user-attachments/assets/a8060e8b-e622-4117-a357-63a5eb8c8f5c" />
+
+fuckass hamster<img width="1053" height="1280" alt="photo_2026-09-23_20-22-02" src="https://github.com/user-attachments/assets/76b22663-c5d2-445c-a2f7-d0759a3001b0" />
